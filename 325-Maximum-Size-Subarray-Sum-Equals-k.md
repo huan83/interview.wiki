@@ -1,15 +1,10 @@
+
 1, -1, 5, -2, 3
 
 ------------
        -----sum = k (数组从开始到-2位置的和 减去 从开始到-1位置的和 ）
-`Markdown wraps code blocks in pre-formatted tags to preserve indentation in your code blocks. To create a code block, indent the entire block by at least 4 spaces or one tab. Markdown will strip the extra indentation you’ve added to the code block.`
-
-`    class Solution {
-    public int subarraySum(int[] nums, int k) {
-        
-    }
-}`
-` ``   
+  
+```java
 public int maxSubArrayLen(int[] nums, int k) {
     HashMap<Integer, Integer> map = new HashMap<Integer, Integer>();
  
@@ -35,4 +30,4 @@ public int maxSubArrayLen(int[] nums, int k) {
     } 
     return max;
     }
-`
+```
